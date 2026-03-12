@@ -1,0 +1,47 @@
+# Seed for DB; optional endpoint per model (overrides OPENAI_BASE_URL when set).
+models:
+  - id: small-general
+    api_model_id: gpt-4o-mini
+    cost: low
+    size: small
+    domain: general
+    description: Fast, cheap, good for simple Q&A and short tasks.
+    default: true
+  - id: medium-general
+    api_model_id: gpt-4o-mini
+    cost: medium
+    size: medium
+    domain: general
+    description: Balanced for moderate complexity and length.
+  - id: large-code
+    api_model_id: gpt-4o
+    cost: high
+    size: large
+    domain: code
+    description: Best for complex code and long context.
+  - id: large-math
+    api_model_id: gpt-4o
+    cost: high
+    size: large
+    domain: math
+    description: Best for math and reasoning tasks.
+  - id: small-code
+    api_model_id: gpt-4o-mini
+    cost: low
+    size: small
+    domain: code
+    description: Quick code completions and simple edits.
+  - id: medium-code
+    api_model_id: gpt-4o-mini
+    cost: medium
+    size: medium
+    domain: code
+    description: Medium complexity code and refactors.
+  # Optional: use endpoint to call a different API for this model
+  # - id: local-ollama
+  #   api_model_id: llama3
+  #   cost: low
+  #   size: medium
+  #   domain: general
+  #   description: Local Ollama model.
+  #   endpoint: http://localhost:11434/v1
